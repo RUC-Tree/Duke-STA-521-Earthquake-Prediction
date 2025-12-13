@@ -3,7 +3,7 @@
 ### Author: Shawn Mo
 This is an overview of a machine learning project for predicting building damage severity from the 2015 Gorkha earthquake in Nepal using ensemble methods (XGBoost and LightGBM). 
 
-- This model finally achieved the best `misclassification rate` and the best `overall rank` in the whold class!
+- This model finally achieved the best misclassification rate and the best overall score in the whold class! (`QWK`: 0.628; `missclassification rate`: 0.248)
 
 *Result updated on Dec 4th, 2025:*
 <p align="center">
